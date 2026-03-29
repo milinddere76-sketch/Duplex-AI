@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  duplex-ai:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./dist:/usr/share/nginx/html
+    environment:
+      - NODE_ENV=production
+    restart: always
+
+networks:
+  default:
+    name: duplex-ai-network

@@ -1,0 +1,87 @@
+.sidebar {
+    height: 100vh;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--sidebar-bg);
+    padding: 25px 15px;
+    width: 70px;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-right: 1px solid var(--border-color);
+}
+
+.sidebar.extended {
+    width: 280px;
+}
+
+.sidebar .menu {
+    font-size: 24px;
+    margin-left: 10px;
+    color: var(--text-soft);
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.new-chat {
+    margin-top: 50px;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 16px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 50px;
+    font-size: 14px;
+    color: var(--text-soft);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.new-chat:hover {
+    background-color: var(--hover-color);
+    border-color: var(--accent-cyan);
+}
+
+.recent {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 0.5s ease;
+}
+
+.recent-title {
+    margin: 30px 0 15px 15px;
+    font-size: 12px;
+    color: var(--text-soft);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.recent-entry {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 15px;
+    border-radius: 50px;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: background 0.2s;
+    font-size: 14px;
+}
+
+.recent-entry:hover {
+    background-color: var(--hover-color);
+    color: var(--accent-cyan);
+}
+
+.bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+@media (max-width: 768px) {
+    .sidebar { display: none; }
+}
+
